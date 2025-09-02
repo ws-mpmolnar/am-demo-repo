@@ -72,3 +72,7 @@ This project uses:
 - **ESLint** for code linting
 
 The app automatically saves your todos to localStorage, so your data persists between sessions.
+
+## 🤖 Devin Integration Test
+
+This line was added by Devin to test repository access and PR creation functionality.
